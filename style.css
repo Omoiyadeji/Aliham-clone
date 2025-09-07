@@ -1,0 +1,314 @@
+body {
+    margin: 0;
+}
+*{
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+    color: black;
+    padding: .75em;
+    display: block;
+}
+#lastIcon{
+    float: right;
+    margin: 2em;
+    width: 2.5em;
+}
+a:hover{
+    background: rgb(235, 235, 235);
+}
+
+header {
+    
+    background: url(./images/first.jpeg);
+    width: 100%;
+    height: 80vh;
+    background-size: cover;
+    background-position-y: 50%;
+    padding: 1.5em;
+}
+img{
+    width: 50%;
+}
+
+#TopLogo {
+    display: flex;
+    justify-content: space-between;
+}
+nav {
+    position: fixed;
+    right: 0;
+    top: 0;
+    background: white;
+    height: 100vh;
+    width: 50%;
+    z-index: 2;
+    transform: translateX(100%);
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+    margin-top: 5em;
+}
+svg {
+    width: 3em;
+}
+
+.close {
+    margin-top: -.6em;
+    cursor: pointer;
+    fill: white;
+}
+
+#hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+color: white;
+text-align: center;
+margin-top: 130px;
+}
+
+h1{
+    font-size: 40px;
+}
+.sub-hero{
+    margin-top: -35px;
+    font-weight: bold;
+}
+
+#third{
+    width: 30%;
+    background-color: #f7941d;
+    padding: 10px;
+margin-top: 20px;
+text-align: center;
+border-radius: 3px;
+}
+
+.SecondHeader{
+    background: #29272e;
+    color: white;
+    text-align: center;
+    padding: 50px 2%;
+}
+#welcome{
+    width: 100%;
+    height: auto;
+    font-size: 150%;
+    text-align: center;
+    padding-bottom: 5px;
+}
+#underline{
+    width: 80px;
+    background: #f7941d;
+    height: 4px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+#home-msg{
+    width: 100%;
+    height: auto;
+    color: #fff;
+    padding-bottom: 20px;
+}
+#engineer{
+    width: 100%;
+    margin: auto;
+    height: auto;
+    line-height: 27px;
+}
+
+#features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+    color: #fff;
+}
+
+#features-inner {
+    width: 45%;
+    background: #2f2e35;
+    padding: 20px 1%;
+    margin: 10px 2.5%;
+    text-align: center;
+}
+
+
+.Tint{
+    fill:  #deb887;
+}
+
+#testimonies{
+    width: 100%;
+    height: auto;
+    padding: 50px 2%;
+    text-align: center;
+}
+
+.sizing{
+    width: 100px;
+    height: auto;
+}
+.testifyWrapper{
+    width: 100%;
+    height: auto;
+    padding: 10px 20px;
+    line-height: 26px;
+}
+#custom {
+    font-size: 150%;
+    width: 100%;
+    height: auto;
+    margin-bottom: 50px;
+}
+
+#testimonyBody {
+    width: 90%;
+    margin: 50px auto;
+    height: auto;
+}
+.testify_testimony{
+    width: 100%;
+    margin: 20px 0px;
+    line-height: 20px;
+
+}
+.testify_name{
+    font-size: 110%;
+}
+.testify_position{
+    color: #9e9a9a;
+    margin: 5px 0px;
+}
+#ThirdHeader{
+width: 100%;
+height: auto;
+background: #000;
+background-image: url(./images/second.jpeg);
+background-size: cover;
+text-align: center;
+padding: 5%;
+color: black;
+}
+
+#prof {
+    font-size: 150%;
+    text-align: center;
+    padding-bottom: 5px;
+    width: 100%;
+    height: auto;
+    
+  }
+  
+
+#aliham{
+    font-size: large;
+    color: #fff;
+}
+
+#footer_top{
+    width: 100%;
+    height: auto;
+    background: #29272e;
+    padding: 20px 5%;
+    color: white;
+}
+
+.footer_header{
+    width: 100%;
+    padding: 5px;
+}
+
+.footer_inner{
+    font-size: 150%;
+    margin-bottom: 20px;
+}
+#footer_image{
+    width: 50%;
+}
+
+.fotter_talk{
+    margin: 20px 0px;
+}
+
+#footer_link{
+    color: white;
+    display: block;
+    padding: 5px 0px;
+}
+#svg_style{
+    fill: white;
+    margin-left: -7px;
+}.email-form {
+    display: flex;
+    max-width: 600px;   /* Optional: total width limit */
+    margin: 20px auto;  /* Center the form */         /* Space between input and button */
+  }
+  
+  .email-input {
+    flex: 2;            /* Takes 2/3 of space */
+    padding: 10px;
+    font-size: 1rem;
+  }
+  
+  .submit-btn {
+    flex: 1;            /* Takes 1/3 of space */
+    padding: 10px;
+    font-size: 1rem;
+    background-color: yellow;
+    border: none;
+    cursor: pointer;
+  }
+  #caller{
+    margin-top: 10px;
+  }
+  #last{
+    background: black;
+    color: white;
+    text-align: center;
+  }
+
+
+  @media only screen and (min-width: 1200px){
+    body{
+        margin: 0;
+    }
+ .close{
+    display: none;
+ }
+
+ nav{
+    transform: translateX(0);
+    position: unset;
+    display: block;
+    width: auto;
+    height: auto;
+    background: none;
+ }
+ #lastIcon{
+display: none;
+ }
+ ul{
+    display: flex;
+    margin: 0;
+ }
+ a{
+    color: white;
+    padding: .5em 1.5em;
+    font-size: .9rem;
+ }
+ a:hover{
+    background: none;
+    text-decoration: underline;
+ }
+ .email-form{
+    margin-left: 3px;
+ }
+  }
